@@ -1,0 +1,21 @@
+{
+  "master_profile": "default",
+  "assume_role": {
+    "enabled": true,
+    "role_name": "OrganizationAccountAccessRole",
+    "session_name": "EC2-Extraction-Session"
+  },
+  "accounts": [
+    {
+      "account_id": "123456789012",
+      "account_name": "Production",
+      "regions": ["us-east-1", "us-west-2", "ap-southeast-1"]
+    },
+    {
+      "account_id": "210987654321",
+      "account_name": "Development",
+      "regions": ["us-east-1", "eu-west-1"]
+    }
+  ],
+  "output_file": "ec2_inventory.csv"
+}
